@@ -4,8 +4,8 @@ import (
 	"math"
 	"time"
 
-	cases "github.com/envoyproxy/protoc-gen-validate/tests/harness/cases/go"
-	other_package "github.com/envoyproxy/protoc-gen-validate/tests/harness/cases/other_package/go"
+	cases "github.com/MathiasGr/protoc-gen-validate/tests/harness/cases/go"
+	other_package "github.com/MathiasGr/protoc-gen-validate/tests/harness/cases/other_package/go"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/anypb"
 	"google.golang.org/protobuf/types/known/durationpb"

@@ -61,7 +61,7 @@ RUN curl https://raw.githubusercontent.com/golang/dep/master/install.sh | sh
 # buildozer
 RUN go get github.com/bazelbuild/buildtools/buildozer
 
-WORKDIR ${GOPATH}/src/github.com/envoyproxy/protoc-gen-validate
+WORKDIR ${GOPATH}/src/github.com/MathiasGr/protoc-gen-validate
 COPY . .
 
 # python must be on PATH for the execution of py_binary bazel targets, but
