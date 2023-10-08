@@ -1,8 +1,9 @@
-module github.com/envoyproxy/protoc-gen-validate
+module github.com/MathiasGr/protoc-gen-validate
 
 go 1.12
 
 require (
+	github.com/golang/protobuf v1.5.2
 	github.com/iancoleman/strcase v0.0.0-20180726023541-3605ed457bf7
 	github.com/lyft/protoc-gen-star v0.5.3
 	github.com/spf13/afero v1.3.4 // indirect
